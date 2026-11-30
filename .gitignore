@@ -1,0 +1,15 @@
+﻿
+# Added for safe GitHub push
+.dart_tool/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+google-services.json
+firebase_options.dart
+*.db
+*.sqlite
+
